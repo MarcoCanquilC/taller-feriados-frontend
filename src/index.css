@@ -1,0 +1,21 @@
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  background-color: #f4f7f5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.home-intro.MuiCard-root {
+  height: 100%;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #123f32, #17624a);
+  color: #fff;
+}
+
+
