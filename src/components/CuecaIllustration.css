@@ -1,0 +1,156 @@
+.cueca {
+  margin-top: 1.5rem;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ffffff0a;
+}
+
+.cueca-art {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 2 / 1;
+  margin: auto;
+}
+
+.cueca-art span { position: absolute; display: block; }
+
+.cueca-mountains {
+  position: absolute;
+  inset: 28% 0 10%;
+  background: #b9ddc51a;
+  clip-path: polygon(0 100%, 20% 18%, 29% 47%, 43% 0, 61% 56%, 75% 23%, 100% 100%);
+}
+
+.cueca-bunting {
+  position: absolute;
+  inset: 3% 5% auto;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #f2e3c590;
+  transform: rotate(-3deg);
+}
+
+.cueca-bunting i {
+  width: 6%;
+  aspect-ratio: 1;
+  background: #f4eee0;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+.cueca-bunting i:nth-child(3n + 1) { background: #ed7567; }
+.cueca-bunting i:nth-child(3n) { background: #779bd0; }
+
+.cueca-ground {
+  position: absolute;
+  inset: auto 12% 7%;
+  height: 8%;
+  border-radius: 50%;
+  background: #082b2680;
+}
+
+.cueca-dancer {
+  position: absolute;
+  bottom: 12%;
+  width: 24%;
+  height: 77%;
+}
+.cueca-huaso { left: 22%; transform: rotate(-7deg); }
+.cueca-china { right: 19%; transform: rotate(8deg); }
+
+.cueca-head {
+  top: 17%; left: 36%; width: 28%; height: 22%;
+  background: #eab084;
+  border-radius: 45% 45% 42% 42%;
+}
+.cueca-head::after {
+  content: '';
+  position: absolute;
+  right: 17%; top: 40%; width: 8%; height: 8%;
+  background: #382a29;
+  border-radius: 50%;
+}
+.cueca-china .cueca-head::after { left: 17%; right: auto; }
+
+.cueca-head::before {
+  content: '';
+  position: absolute;
+  right: 15%; top: 60%; width: 30%; height: 15%;
+  border-bottom: 2px solid #754238;
+  border-radius: 0 0 50% 50%;
+}
+.cueca-china .cueca-head::before { left: 15%; right: auto; }
+
+.cueca-hat {
+  top: 11%; left: 24%; width: 52%; height: 13%;
+  background: #e6ca92;
+  border-radius: 45% 45% 15% 15%;
+  border-bottom: 5px solid #654b3d;
+}
+.cueca-hat::after {
+  content: '';
+  position: absolute;
+  bottom: -7px; left: -22%; width: 144%; height: 6px;
+  border-radius: 50%; background: #e6ca92;
+}
+.cueca-huaso .cueca-body {
+  top: 37%; left: 12%; width: 78%; height: 39%;
+  background: repeating-linear-gradient(0deg, #a34338 0 15%, #ebcfaa 15% 20%, #633e35 20% 28%, #ebcfaa 28% 32%);
+  clip-path: polygon(24% 0, 76% 0, 100% 76%, 50% 100%, 0 76%);
+}
+
+.cueca-leg {
+  bottom: 0; width: 17%; height: 36%;
+  background: #34383d;
+  border-radius: 3px 3px 5px 5px;
+  transform-origin: top;
+  border-bottom: 9px solid #222b2c;
+}
+.cueca-leg-left { left: 31%; transform: rotate(14deg); }
+.cueca-leg-right { left: 53%; transform: rotate(-17deg); }
+.cueca-china .cueca-leg { height: 23%; background: #eab084; width: 12%; }
+
+.cueca-arm {
+  width: 12%; height: 33%; background: #eab084;
+  border-radius: 12px;
+  transform-origin: bottom center;
+}
+.cueca-arm-raised { top: 12%; left: 62%; transform: rotate(28deg); }
+.cueca-arm-low { top: 33%; left: 18%; transform: rotate(28deg); }
+.cueca-china .cueca-arm-raised { left: 24%; transform: rotate(-30deg); }
+.cueca-china .cueca-arm-low { left: 68%; transform: rotate(-35deg); }
+.cueca-handkerchief {
+  top: 1%; left: 77%; width: 27%; height: 22%;
+  background: #fffaf0;
+  clip-path: polygon(0 0, 90% 15%, 72% 55%, 100% 100%, 15% 80%);
+  transform: rotate(-14deg);
+}
+.cueca-china .cueca-handkerchief { left: -1%; transform: rotate(16deg); }
+
+.cueca-hair {
+  top: 14%; left: 31%; width: 39%; height: 35%;
+  background: #352a2b; border-radius: 48% 48% 35% 35%;
+}
+.cueca-china .cueca-body {
+  top: 37%; left: 30%; width: 40%; height: 27%;
+  background: #e87870;
+  border-radius: 12px 12px 0 0;
+}
+.cueca-skirt {
+  top: 55%; left: -4%; width: 108%; height: 39%;
+  border-radius: 12% 12% 45% 45%;
+  background: radial-gradient(circle, #fff1d2 0 2px, transparent 3px) 0 0 / 17px 17px, #d6605d;
+  clip-path: polygon(33% 0, 67% 0, 100% 80%, 82% 94%, 50% 100%, 18% 94%, 0 80%);
+}
+.cueca-skirt::after {
+  content: '';
+  position: absolute;
+  inset: 65% -10% 15%;
+  border-block: 4px solid #fff0db;
+  border-radius: 50%;
+}
+.cueca-flower {
+  top: 19%; left: 59%; width: 15%; height: 10%;
+  background: #e95e58;
+  border: 3px dotted #ffd6af;
+  border-radius: 50%;
+}
